@@ -1,23 +1,21 @@
 # Mi idea
 
-> Completa este archivo con ayuda de tu asistente de código. Él lo lee antes de cada tarea (ver AGENTS.md).
-
 ## ¿Qué es?
-<!-- Una frase. Ej: Tienda online de café de especialidad colombiano. -->
+Biblioteca digital para pedir prestados o comprar libros, con catálogo y recomendaciones personalizadas.
 
 ## ¿Para quién?
-<!-- Quién lo va a usar. -->
+Público general: cualquier persona que quiera descubrir, comprar o pedir prestado un libro.
 
 ## Elementos que maneja
-<!-- Qué guarda tu proyecto y sus campos. Ej: Productos con nombre, descripción, categoría y precio. -->
+Libros con: título (nombre), descripción, género (categoría) y precio (de venta o de préstamo).
 
 ## Dato extra
-<!-- Un campo nuevo que tendrá cada elemento, con su tipo. Ej: stock (número entero). -->
+rating: número decimal de 1 a 5 con la calificación de los lectores.
 
 ## Marca
-- Nombre:
-- Eslogan:
-- Color principal (hex):
+- Nombre: Nido de Libros
+- Eslogan: Un nido para cada lector
+- Color principal (hex): #0F766E
 
 ## Asistente de mi producto (bonus)
-<!-- Qué haría el chat dentro de tu app. Ej: Recomienda cafés según el gusto del cliente. -->
+"Recomienda tu próxima lectura": conversa con el lector y le sugiere libros del catálogo según su género favorito, su presupuesto y el rating.
