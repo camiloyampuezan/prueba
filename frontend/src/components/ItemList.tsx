@@ -12,7 +12,9 @@ export function ItemList({ items, onDelete }: { items: Item[]; onDelete: (id: nu
           <span className="badge">{item.category}</span>
           <h3>{item.name}</h3>
           <p className="muted">{item.description}</p>
-          {/* 👉 TODO PASO React: muestra aquí tu propiedad nueva, ej: <p>Stock: {item.stock}</p> */}
+          <p className="rating" aria-label={`Calificación de lectores: ${item.rating} de 5`}>
+            ★ {item.rating.toFixed(1)} / 5
+          </p>
           <div className="card-footer">
             <strong>{money.format(item.price)}</strong>
             <button className="link" onClick={() => onDelete(item.id)}>

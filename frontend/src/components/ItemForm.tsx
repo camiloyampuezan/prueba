@@ -2,7 +2,7 @@ import { useState, type FormEvent } from "react";
 import { api } from "../api";
 import type { NewItem } from "../types";
 
-const empty: NewItem = { name: "", description: "", category: "", price: 0 };
+const empty: NewItem = { name: "", description: "", category: "", price: 0, rating: 0 };
 
 export function ItemForm({ onCreated }: { onCreated: () => void }) {
   const [form, setForm] = useState<NewItem>(empty);
